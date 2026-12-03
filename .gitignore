@@ -1,0 +1,90 @@
+# Local Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local configuration and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.partial.csv
+logs/
+log/
+tmp/
+
+# Generated evaluation artifacts and caches
+*.csv
+*.scv
+cache/
+.cache/
+outputs/
+output/
+results/
+reports/
+wandb/
+tensorboard/
+multirun/
+
+# Model checkpoints and tensor/feature caches
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.pb
+*.tflite
+*.npy
+*.npz
+*.pkl
+*.pickle
+
+# Audio, video, and dataset archives
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.aac
+*.ogg
+*.opus
+*.mp4
+*.mkv
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# Containers and native/build artifacts
+*.sif
+*.img
+*.so
+*.dylib
+*.dll
+build/
+dist/
+*.egg-info/
+
+# Generated visual reports
+*.html
+
+# ViSQOL is fetched and built by the user, not vendored here.
+# See signal_evals/VISQOL_SETUP.md.
+signal_evals/visqol/
+
+# Accidental local mount used by distribution evaluation runs.
+distribution_evals/mnt/

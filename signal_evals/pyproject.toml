@@ -1,0 +1,22 @@
+[project]
+name = "signal-eval"
+version = "0.1.0"
+description = "Signal-based audio evaluation metrics"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0.0",
+    "torchaudio>=2.0.0",
+    "numpy",
+    "scipy",
+    "librosa",
+    "soundfile",
+    "tqdm",
+    "argbind>=0.3.9",
+    "descript-audiotools>=0.7.2",
+    "pandas>=2.0.3",
+    "museval>=0.4.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
